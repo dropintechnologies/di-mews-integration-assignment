@@ -1,10 +1,11 @@
 <?php
 
-namespace App\Services;
+namespace App\Pms\Services;
 
+use App\Pms\Contracts\PmsApi;
 use Exception;
 
-class LegacyPmsApi
+class LegacyPmsApi implements PmsApi
 {
     public function fetchReservation(string $reservationId): array
     {

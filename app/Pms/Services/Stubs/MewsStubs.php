@@ -1,6 +1,6 @@
 <?php
 
-namespace App\Services\Stubs;
+namespace App\Pms\Services\Stubs;
 
 class MewsStubs
 {

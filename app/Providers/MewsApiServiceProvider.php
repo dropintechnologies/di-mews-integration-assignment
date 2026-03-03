@@ -2,7 +2,7 @@
 
 namespace App\Providers;
 
-use App\Services\Stubs\MewsStubs;
+use App\Pms\Services\Stubs\MewsStubs;
 use Illuminate\Http\Client\Request;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\ServiceProvider;

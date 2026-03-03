@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    'mews' => [
+        'client_token' => env('MEWS_CLIENT_TOKEN'),
+        'access_token' => env('MEWS_ACCESS_TOKEN'),
+        'client' => env('MEWS_CLIENT', 'Drop.in 1.0.0'),
+    ],
 ];

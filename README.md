@@ -188,7 +188,7 @@ The Mews Connector API is **fully stubbed** in this project — no real API call
 
 1. **`MewsApiServiceProvider`** (`app/Providers/MewsApiServiceProvider.php`) registers in `bootstrap/providers.php` and calls `Http::fake()` on boot. This intercepts all HTTP requests to `api.mews-demo.com` and returns stubbed responses.
 
-2. **`MewsStubs`** (`app/Services/Stubs/MewsStubs.php`) contains the fake response data. The response shapes match the real [Mews Connector API](https://docs.mews.com/connector-api) so your implementation can be modelled after the real docs.
+2. **`MewsStubs`** (`app/Pms/Services/Stubs/MewsStubs.php`) contains the fake response data. The response shapes match the real [Mews Connector API](https://docs.mews.com/connector-api) so your implementation can be modelled after the real docs.
 
 3. **Configuration** lives in `config/mews.php` and reads from environment variables (`MEWS_API_URL`, `MEWS_CLIENT_TOKEN`, `MEWS_ACCESS_TOKEN`). The tokens are intentionally blank.
 
